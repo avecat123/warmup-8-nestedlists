@@ -1,0 +1,28 @@
+.specials {
+    background-color: #b8caff;
+    padding: 20px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+
+    margin: 20px 0 50px 0;
+
+    border-top: 6px solid #000000;
+    border-bottom: #000000 6px solid;
+}
+
+.meals-of-the-day {
+    list-style-type: none;
+    padding-left: 0px;
+}
+
+.meal-name {
+    margin: 0px;
+}
+
+.meal {
+    margin-bottom: 20px;
+}
+
+.site-id {
+    padding: 20px;
+}
